@@ -1,5 +1,14 @@
 # What's new in RePair
 
+## 1.0.69 (2026-11-28)
+
+### New
+- RePair now works whatever your phone's region (CSC) is.
+
+### Fixed
+- Connecting to your car over Bluetooth is now quicker and more reliable.
+- Small clean-ups and improvements.
+
 ## 1.0.68 (2026-11-27)
 
 ### New
