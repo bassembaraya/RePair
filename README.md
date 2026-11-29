@@ -14,9 +14,9 @@ normal and Android Auto keeps working.
 
 ## Watch how to set it up 🎬
 
-Every step from the first open until RePair is ready for the car, in about 2 minutes:
+Every step from downloading RePair until it is ready for the car, in about 3 minutes:
 
-https://github.com/user-attachments/assets/340f23b9-8416-4a5c-8042-273fdb70092c
+https://github.com/user-attachments/assets/08d0556f-c2f9-4aa0-a7e2-a83a26cd96ae
 
 ## Vexer, RePair's helper 🤖
 
