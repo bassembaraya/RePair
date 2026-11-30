@@ -172,6 +172,10 @@ results**.
   RePair starts a short Google Maps navigation on the car screen and ends it as soon as it
   starts, so the map stays there. It works with the phone locked and opens nothing on the phone. It takes
   about 15 seconds, as Google Maps counts down before it starts. *Try now* runs it at home.
+- **Block the car instead** (experimental, off by default; turn it on yourself to try it).
+  Instead of turning Bluetooth off during a run, RePair blocks only your car until the car's
+  channel is open, then allows it again. Your other Bluetooth devices stay connected, and Android
+  Auto can connect faster. If it doesn't work well with your car, turn it off.
 - **Run results**: a toast and a notification, each set to Off, Failures only or Always.
 - **Samsung routines**: pick one of your Samsung routines to start when a run starts and one to
   start when it ends. Only routines that you start manually can be picked (with just one, it's
