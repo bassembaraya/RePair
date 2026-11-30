@@ -1,5 +1,24 @@
 # What's new in RePair
 
+## 1.0.74 (2026-11-30)
+
+### New
+- More than one car: RePair now works with whichever of your cars connects, even when Bluetooth was off.
+- New dark and light colors: dark mode is a deeper black, light mode a clean light grey with white boxes.
+- **New setting: Block the car instead** (experimental)
+  - It's **off by default**. To try it, turn it on yourself in **Settings > Block the car instead**.
+  - Or tap the new bell at the top and press **Try now**.
+  - When it's on, RePair blocks only your car during a run, instead of turning Bluetooth off.
+  - Your other Bluetooth devices (watch, earbuds) stay connected.
+  - Android Auto can connect faster, because Bluetooth doesn't turn off and on again.
+  - If it doesn't work well with your car, turn it off and RePair works as before.
+- RePair now works whatever your phone's region (CSC) is.
+
+### Fixed
+- If RePair is closed in the middle of a run, opening it again now puts everything back the way it was: airplane mode, Wi-Fi, Bluetooth and your cars.
+- If a run fails, Wi-Fi and Bluetooth go back off when they were off before the run.
+- With "Block the car instead" on, a car could stay blocked over Bluetooth after an interrupted run.
+
 ## 1.0.73 (2026-11-30)
 
 ### New
