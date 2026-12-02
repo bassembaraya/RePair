@@ -110,9 +110,9 @@ doesn't connect even this way, the problem is something RePair can't fix (the ca
 - Wi-Fi and Developer options, to set up **Vexer** once: RePair's own helper, set up on the
   phone, no computer needed. After a restart it connects again by itself when the phone joins
   Wi-Fi. Prefer [Shizuku](https://shizuku.rikka.app/)? It still works (Settings > Helper).
-  A bank app refuses to open with Developer options on? Turn on **Debugging off between runs**
-  (Settings > Helper, Vexer only): they stay off, and RePair turns them on for each run and off
-  again when the run ends.
+  Want Developer options off, for example because a bank app won't open while they are on? Turn on
+  **Keep developer options off** (Settings > Developer options, Vexer only): they stay off, and
+  RePair turns them on for each run and off again when the run ends.
   It's a workaround and may not be stable yet.
 - Any phone region (CSC). Regions proven to open the car's channel: **India**, **Sweden**,
   **UAE** and **Thailand**. A region that blocks it works too. RePair checks your region for you.
