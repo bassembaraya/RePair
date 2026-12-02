@@ -1,5 +1,14 @@
 # What's new in RePair
 
+## 1.0.77 (2026-12-02)
+
+### New
+- RePair now tells you when a new version is out, and sometimes shares a tip, even if you don't open the app.
+- "Keep developer options off" has its own place in Settings.
+
+### Fixed
+- Shorter texts and small fixes.
+
 ## 1.0.76 (2026-12-02)
 
 ### New
