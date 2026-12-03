@@ -124,6 +124,9 @@ doesn't connect even this way, the problem is something RePair can't fix (the ca
 
 1. Download `RePair-x.y.z.apk` from [Releases](../../releases/latest) and install it. If Android
    asks, allow installing from your browser or file manager.
+   Samsung refuses to install it? Samsung's **Auto Blocker** blocks apps from outside the Play
+   Store and the Galaxy Store. Turn it off in *Settings > Security and privacy > Auto Blocker*,
+   install RePair, then turn it back on if you like.
 2. Open RePair and set up **Vexer**: connect to Wi-Fi, tap **Pair**, then *Pair device with
    pairing code* in Wireless debugging, and type the code in RePair's notification. RePair shows
    how to turn on Developer options if they're off, and its notification tells you each step.
