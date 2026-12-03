@@ -1,5 +1,15 @@
 # What's new in RePair
 
+## 1.0.80 (2026-12-03)
+
+### New
+- Tips in the bell now take you to their setting, and you decide whether to change it. The setting lights up so it's easy to find.
+- Faster start: the first step of a run now takes about 1 second instead of 5.
+- RePair now tells you when a new version is out, and sometimes shares a tip, even if you don't open the app.
+
+### Fixed
+- Small fixes.
+
 ## 1.0.79 (2026-12-03)
 
 ### New
