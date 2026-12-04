@@ -53,8 +53,8 @@ airplane mode). For that it needs a helper with more rights than a normal app.
 
 Wireless Android Auto talks to your car over 5 GHz Wi-Fi. Your phone decides which Wi-Fi channels
 it's allowed to use based on the country of the mobile network it sees. In some countries (Egypt,
-for example) the 5 GHz channel some cars use isn't on that list. So the
-phone simply can't see the car's Wi-Fi, and Android Auto waits forever.
+for example) the 5 GHz channel some cars use isn't on that list. So the phone simply can't see
+the car's Wi-Fi, and Android Auto waits forever.
 
 ## What RePair does ✨
 
