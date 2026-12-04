@@ -1,7 +1,7 @@
 # RePair 🚗📶
 
 **One-tap fix for wireless Android Auto when your phone's Wi-Fi country blocks the car's 5 GHz
-channel.** **Made for Samsung phones with Android 15 or newer** (tested on Galaxy phones). Other
+channel.** **Made for Samsung phones with Android 16 or newer** (tested on Galaxy phones). Other
 brands may or may not work: not tested, try at your own risk. No root: uses Vexer, RePair's own
 helper (or Shizuku).
 
@@ -81,8 +81,8 @@ Two things matter:
 Android Auto to a car or a phone that doesn't have it. It only helps when the only thing in the
 way is the Wi-Fi country.
 
-**2. Your phone should have Android 15 or newer.** Older versions may not let RePair's helper
-change the Wi-Fi settings it needs (RePair tells you if so).
+**2. Your phone should have Android 16 or newer.** Older versions don't let RePair's helper
+change the Wi-Fi setting it needs (RePair tells you if so).
 
 Your phone's region (on Samsung, its CSC) can be any country. With a region like India (INS),
 RePair uses it. A region that blocks the car's channel itself works too (tested at home and in the car).
@@ -105,8 +105,8 @@ doesn't connect even this way, the problem is something RePair can't fix (the ca
 
 ## What you need 📋
 
-- Android 15 or newer, with the latest system updates. It installs on Android 12 to 14 too, but
-  the Wi-Fi switch it needs may be missing there, and RePair tells you if it is.
+- Android 16 or newer, with the latest system updates. It installs on older Android too, but it
+  can't switch the Wi-Fi country there, and RePair tells you so.
 - Wi-Fi and Developer options, to set up **Vexer** once: RePair's own helper, set up on the
   phone, no computer needed. After a restart it connects again by itself when the phone joins
   Wi-Fi. Prefer [Shizuku](https://shizuku.rikka.app/)? It still works (Settings > Helper).
