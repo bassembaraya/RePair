@@ -4,6 +4,7 @@
 
 ### New
 - Stop now ends every run, also runs started from the Quick Settings tile, a shortcut, Samsung Routines or Tasker. After a Stop, airplane mode, Bluetooth and your Wi-Fi settings always go back to how they were.
+- If your car drops Bluetooth while RePair waits for Android Auto, RePair connects it again right away.
 - RePair now works when Wi-Fi and Wi-Fi scanning are both off.
 - Shorter lines while a run goes. "Block the car instead" is no longer marked Experimental.
 
