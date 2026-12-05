@@ -1,13 +1,14 @@
 # RePair 🚗📶
 
-**One-tap fix for wireless Android Auto when your phone's Wi-Fi country blocks the car's 5 GHz
-channel.** **Made for Samsung phones with Android 15 or newer** (tested on Galaxy phones). Other
+**One-tap fix for wireless Android Auto when it won't connect because your phone can't see the
+car's 5 GHz Wi-Fi.** **Made for Samsung phones with Android 15 or newer** (tested on Galaxy phones). Other
 brands may or may not work: not tested, try at your own risk. No root: uses Vexer, RePair's own
 helper (or Shizuku).
 
-How it works: RePair briefly takes the mobile network out of the picture, so Wi-Fi uses another
-country's rules and the car's channel opens. Once Android Auto connects, everything goes back to
-normal and Android Auto keeps working.
+How it works: your phone picks its Wi-Fi channels from the mobile network it sees. For the short
+time Android Auto needs to connect, RePair turns the mobile network off, and the phone's Wi-Fi
+switches to a region that includes your car's channel. Once Android Auto connects, your mobile
+network comes back and Android Auto keeps working.
 
 > ⚠️ **Use at your own risk.** RePair changes system settings through its helper. I'm not
 > responsible for any damage, data loss or a bricked phone.
@@ -58,9 +59,8 @@ the car's Wi-Fi, and Android Auto waits forever.
 
 ## What RePair does ✨
 
-With one tap, RePair makes your phone forget the mobile network's country for a moment, and Wi-Fi
-switches to a country whose rules open the car's channel. This works whatever your phone's region
-(CSC) is.
+With one tap, RePair turns the mobile network off for a moment, and the phone's Wi-Fi switches to
+a region that includes your car's channel. This works whatever your phone's region (CSC) is.
 
 Then RePair reconnects the car, waits for Android Auto to connect, and turns your mobile network
 back on. Android Auto keeps working after that, because the phone doesn't change the Wi-Fi country
@@ -85,12 +85,12 @@ way is the Wi-Fi country.
 change the Wi-Fi settings it needs (RePair tells you if so).
 
 Your phone's region (on Samsung, its CSC) can be any country. With a region like India (INS),
-RePair uses it. A region that blocks the car's channel itself works too (tested at home and in the car).
+RePair uses it. A region that doesn't include the car's channel works too (tested at home and in the car).
 
 ### Test it by hand first (no app needed)
 
-This works only when your phone's own region opens the car's channel. If your region blocks it too,
-skip it: there's no manual way, and RePair handles it.
+This works only when your phone's own region includes the car's channel. If your region doesn't include it
+either, skip it: there's no manual way, and RePair handles it.
 
 1. Turn on **airplane mode**.
 2. **Restart the phone.** It comes back still in airplane mode, without ever seeing the mobile
@@ -114,8 +114,8 @@ doesn't connect even this way, the problem is something RePair can't fix (the ca
   **Keep developer options off** (Settings > Developer options, Vexer only): they stay off, and
   RePair turns them on for each run and off again when the run ends.
   It's a workaround and may not be stable yet.
-- Any phone region (CSC). Regions proven to open the car's channel: **India**, **Sweden**,
-  **UAE** and **Thailand**. A region that blocks it works too. RePair checks your region for you.
+- Any phone region (CSC). Regions that included the car's channel in tests: **India**,
+  **Sweden**, **UAE** and **Thailand**. A region that doesn't include it works too. RePair checks your region for you.
 - Your car paired with your phone over Bluetooth.
 
 ## Getting started 🚀
@@ -166,8 +166,8 @@ results**.
   end before it starts, for up to 60 minutes (you can set 5 to 120). You can also choose Run
   anyway or Don't run.
 - **Wi-Fi country for the run** (United Kingdom by default). Only used when your phone's region
-  blocks the car's channel too: the Wi-Fi country RePair uses during the run. Choices: United Kingdom, United States, United
-  Arab Emirates, Thailand and India. All five opened the car's channel in tests.
+  doesn't include the car's channel either: the Wi-Fi country RePair uses during the run. Choices: United Kingdom, United States, United
+  Arab Emirates, Thailand and India. All five included the car's channel in tests.
 - **Wait for Android Auto**: how long RePair waits for the phone to join the car's Wi-Fi before it
   gives up, from 10 to 60 seconds (60 by default). It stops waiting as soon as the phone joins.
 - **Map behind the wheel** (off by default). Made for the Renault Austral, which shows the map
