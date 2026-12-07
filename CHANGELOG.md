@@ -1,5 +1,15 @@
 # What's new in RePair
 
+## 1.0.83 (2026-12-07)
+
+### New
+- If RePair gets closed in the middle of a run (by the phone, or a restart), it now puts your car, airplane mode and Wi-Fi back by itself, even with developer options off.
+- If it can't, a card on the main screen tells you what is still changed and what to do.
+
+### Fixed
+- A run from a routine or Tasker that got cut off no longer starts again by itself later.
+- Other small fixes.
+
 ## 1.0.82 (2026-12-05)
 
 ### New
