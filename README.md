@@ -143,6 +143,9 @@ doesn't connect even this way, the problem is something RePair can't fix (the ca
 - **Samsung Modes and Routines**: add an action: Apps, *Open an app or do an app action*, RePair,
   *Run RePair in the background*. It runs quietly without opening the app, for example when
   your phone connects to the car's Bluetooth.
+- **RePair's switch**: the switch at the top of the main screen turns RePair on or off. Off
+  stops a run that's going and puts everything back, and nothing starts RePair until you turn it on
+  again.
 - **By itself when your car connects**: turn on **Settings, Start when my car connects**. When one
   of your cars connects over Bluetooth and Android Auto isn't running, RePair runs once, right away.
   If a Samsung routine or Tasker task already starts RePair when your car connects, turn that routine or task off.
