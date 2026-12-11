@@ -134,7 +134,7 @@ doesn't connect even this way, the problem is something RePair can't fix (the ca
 3. Tap **Choose**, allow Nearby devices, and pick your car.
 4. The checklist on the main screen tells you if anything is still missing.
 
-## Five ways to run it 🎛️
+## Six ways to run it 🎛️
 
 - **The big button** in the app: *RePair Android Auto*. You can watch every step live, with a log.
 - **Quick Settings tile**: edit your Quick Settings panel and add the *RePair* tile. One tap and it
@@ -143,6 +143,10 @@ doesn't connect even this way, the problem is something RePair can't fix (the ca
 - **Samsung Modes and Routines**: add an action: Apps, *Open an app or do an app action*, RePair,
   *Run RePair in the background*. It runs quietly without opening the app, for example when
   your phone connects to the car's Bluetooth.
+- **By itself when your car connects**: turn on **Settings, Start when my car connects**. When one
+  of your cars connects over Bluetooth and Android Auto doesn't start on its own within 15 s,
+  RePair runs. If Android Auto still doesn't start, it runs one more time. If a Samsung routine or
+  Tasker task already does this, turn one of them off.
 - **Tasker**: the *RePair* plugin action gives you:
   - `%repair_status`: `true` if the run worked (or Android Auto was already connected), `false`
     if it failed
@@ -162,6 +166,8 @@ results**.
 
 ## Settings ⚙️
 
+- **Start when my car connects** (off by default). RePair runs by itself when one of your cars
+  connects and Android Auto doesn't start. It won't start again for 5 minutes after any run.
 - **On a call** (Wait by default). Airplane mode would end your call, so RePair waits for it to
   end before it starts, for up to 60 minutes (you can set 5 to 120). You can also choose Run
   anyway or Don't run.
@@ -210,7 +216,9 @@ results**.
   download an update when you tap Update. Nothing about you or your phone is sent, and runs from
   the tile, Routines or Tasker never go online.
 - Nothing runs in the background unless you start a run. The tile and the shortcut don't keep
-  anything running either.
+  anything running either. With **Start when my car connects** on, any Bluetooth device that
+  connects, like earbuds or a watch, wakes RePair for a moment so it can check whether it's one
+  of your cars.
 - The log on the screen is gone when you close the app. RePair also keeps a record of what it did
   on your phone in the last two weeks. It has your phone model, your settings, your country and
   time zone, what each run did, and which apps turned Wi-Fi or Bluetooth on or off during a run.
