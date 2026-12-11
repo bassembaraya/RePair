@@ -167,7 +167,7 @@ results**.
 
 - **Start when my car connects** (off by default). RePair runs by itself when one of your cars
   connects and Android Auto doesn't start. It doesn't start when airplane mode is on, when the phone is
-  already on your car's Wi-Fi, or when the car reconnects because of RePair's own run.
+  already on your car's Wi-Fi, or while a run is going.
 - **On a call** (Wait by default). Airplane mode would end your call, so RePair waits for it to
   end before it starts, for up to 60 minutes (you can set 5 to 120). You can also choose Run
   anyway or Don't run.
