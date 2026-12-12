@@ -148,7 +148,7 @@ doesn't connect even this way, the problem is something RePair can't fix (the ca
   again.
 - **By itself when your car connects**: turn on **Settings, Start when my car connects**. When one
   of your cars connects over Bluetooth and Android Auto isn't running, RePair runs once, right away.
-  If a Samsung routine or Tasker task already starts RePair when your car connects, turn that routine or task off.
+  If a Samsung routine or Tasker task already starts RePair when your car connects, turn that routine or task off. If it doesn't work well for you, turn the setting off and start RePair the way you did before.
 - **Tasker**: the *RePair* plugin action gives you:
   - `%repair_status`: `true` if the run worked (or Android Auto was already connected), `false`
     if it failed

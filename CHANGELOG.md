@@ -3,8 +3,9 @@
 ## 1.0.84 (2026-12-12)
 
 ### New
-- An on and off switch at the top of the main screen. Off stops a run that's going and puts everything back. While it's off, nothing starts RePair.
-- RePair can start by itself when your car connects: turn on **Settings > Start when my car connects**. It runs once when your car connects and Android Auto isn't running. If a Samsung routine or Tasker task already starts RePair, turn that off.
+- **One switch for all of RePair.** It's at the top of the main screen. Turn it off and nothing starts RePair, not even your car. Off also stops a run that's going and puts everything back.
+- **RePair now starts by itself when your car connects.** Turn on **Settings > Start when my car connects**, and RePair runs once when your car connects and Android Auto isn't running. No routine needed.
+- **Note:** if a Samsung routine or Tasker task already starts RePair when your car connects, turn it off, so RePair doesn't run twice. If the new start doesn't work well for you, turn the setting off and start RePair the way you did before.
 
 ### Fixed
 - Other small fixes.
