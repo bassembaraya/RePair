@@ -21,7 +21,7 @@ https://github.com/user-attachments/assets/08d0556f-c2f9-4aa0-a7e2-a83a26cd96ae
 
 Recommended settings (leave the rest as they are):
 
-<p align="center">
+<p>
   <img src="images/recommended-settings-1.jpg" alt="Recommended settings: Vexer with reconnect on, Keep developer options off on, Start when my car connects on, On a call: Wait" height="480">
   <img src="images/recommended-settings-2.jpg" alt="Recommended settings: Wait for Android Auto 60 s, Map behind the wheel off, Block the car instead on, Toast on failures" height="480">
 </p>
