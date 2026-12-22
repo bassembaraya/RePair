@@ -1,5 +1,16 @@
 # What's new in RePair
 
+## 1.0.85 (2026-12-22)
+
+### New
+- **RePair in Arabic.** RePair follows your phone's language. To choose Arabic or English, go to **Settings > Language**.
+- **Tasker: save your RePair actions once.** If a Tasker task uses a RePair action, open that action in Tasker and tap **Save** once. Until you do, Tasker shows an error and the action doesn't run.
+
+### Fixed
+- RePair now always switches Wi-Fi to the country you picked, whatever region your phone is set to.
+- No more false "5 GHz isn't open" warning or extra Wi-Fi restart when you run RePair again in the car.
+- Other small fixes.
+
 ## 1.0.84 (2026-12-12)
 
 ### New

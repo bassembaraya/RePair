@@ -94,22 +94,6 @@ change the Wi-Fi settings it needs (RePair tells you if so).
 Your phone's region (on Samsung, its CSC) can be any country. With a region like India (INS),
 RePair uses it. A region that doesn't include the car's channel works too (tested at home and in the car).
 
-### Test it by hand first (no app needed)
-
-This works only when your phone's own region includes the car's channel. If your region doesn't include it
-either, skip it: there's no manual way, and RePair handles it.
-
-1. Turn on **airplane mode**.
-2. **Restart the phone.** It comes back still in airplane mode, without ever seeing the mobile
-   network, so Wi-Fi follows your phone's own region instead.
-3. Turn **Bluetooth** and **Wi-Fi** back on (airplane mode stays on).
-4. Start the car and let **wireless Android Auto** connect.
-5. Once Android Auto is running, turn **airplane mode off**. Your mobile signal comes back, and
-   Android Auto keeps working.
-
-**If this works, RePair will work for you too**, with one tap and no restart. If Android Auto
-doesn't connect even this way, the problem is something RePair can't fix (the car or the phone).
-
 ## What you need 📋
 
 - Android 15 or newer, with the latest system updates. It installs on Android 12 to 14 too, but
@@ -205,6 +189,7 @@ results**.
   `%repair_result`, `%repair_airplane_on` and `%repair_airplane_off`, so it can react to how the
   run went. Needs Tasker's *Allow External Access* (Preferences, Misc).
 - **Theme**: Light, Dark or System.
+- **Language**: English or Arabic (RePair follows the phone's language by default).
 
 ## Handy tips 💡
 
