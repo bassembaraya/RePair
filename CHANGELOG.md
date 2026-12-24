@@ -1,5 +1,13 @@
 # What's new in RePair
 
+## 1.0.86 (2026-12-24)
+
+### Fixed
+- **Stays connected to your car.** Some phones lost the car's Wi-Fi just before Android Auto could start. Now they hold on to it.
+- **Works on the OnePlus 12 too.**
+- **Faster setup.** After you type the code, RePair is ready in a few seconds.
+- Other small fixes.
+
 ## 1.0.85 (2026-12-22)
 
 ### New

@@ -1,8 +1,9 @@
 # RePair 🚗📶
 
 **One-tap fix for wireless Android Auto when it won't connect because your phone can't see the
-car's 5 GHz Wi-Fi.** **Made for Samsung phones with Android 15 or newer** (tested on Galaxy phones). Other
-brands may or may not work: not tested, try at your own risk. No root: uses Vexer, RePair's own
+car's 5 GHz Wi-Fi.** **Made for Samsung phones with
+Android 15 or newer.** It works on the OnePlus 12 too. It may not work on other phones, so try it at
+your own risk. No root: uses Vexer, RePair's own
 helper (or Shizuku).
 
 How it works: your phone picks its Wi-Fi channels from the mobile network it sees. For the short
@@ -37,17 +38,15 @@ airplane mode). For that it needs a helper with more rights than a normal app.
 - RePair needs one helper: Vexer or [Shizuku](https://shizuku.rikka.app/). Shizuku still works if
   you prefer it: **Settings > Helper**. (Shizuku has to be started again after every restart.
   Vexer doesn't.)
-- Already set up Vexer in another of your apps? Tap **Pair** (and **Allow** if it asks). No code
+- Already set up Vexer in another of your apps? Tap **Pair**. No code
   needed.
 
 [⬇️ Download the latest version](../../releases/latest) · [What's new](CHANGELOG.md)
 
-> **Why I made RePair:** I built it to fix wireless Android Auto on my own Samsung Galaxy S24
-> Ultra, and that's the phone it's tested on. I'm sharing it because it could help other phones
-> with the same problem.
+> **Why I made RePair:** I made RePair because wireless Android Auto didn't work on my own Galaxy S24
+> Ultra. I'm sharing it because your phone may have the same problem.
 >
-> You're welcome to try it. Just keep in mind there are no plans to support other devices, so if
-> it doesn't work on yours, it may stay that way.
+> You're welcome to try it, but I can't promise it works on every phone.
 
 <p align="center">
   <img src="images/main-screen-v3.jpg" alt="RePair main screen after a run that connected Android Auto" height="360">
@@ -93,6 +92,18 @@ change the Wi-Fi settings it needs (RePair tells you if so).
 
 Your phone's region (on Samsung, its CSC) can be any country. With a region like India (INS),
 RePair uses it. A region that doesn't include the car's channel works too (tested at home and in the car).
+
+**Reported working by users**
+
+| Phone | Android |
+|---|---|
+| Galaxy S26 Ultra | 17 |
+| Galaxy S25 Ultra | 17 |
+| Galaxy S24 Ultra | 17 |
+| Galaxy S23 Ultra | 17 |
+| OnePlus 12 | 17 |
+
+This isn't a guarantee, and other phones may work too. If RePair works on yours, tell me and I'll add it.
 
 ## What you need 📋
 
@@ -217,6 +228,8 @@ results**.
 - The log on the screen is gone when you close the app. RePair also keeps a record of what it did
   on your phone in the last two weeks. It has your phone model, your settings, your country and
   time zone, what each run did, and which apps turned Wi-Fi or Bluetooth on or off during a run.
+  If your phone's Wi-Fi country was locked, the record also lists the phone's own apps that may have
+  locked it.
   It has no Wi-Fi or Bluetooth names, car names, addresses or locations, and it never leaves your
   phone unless you share it yourself.
 
