@@ -1,5 +1,13 @@
 # What's new in RePair
 
+## 1.0.87 (2026-12-31)
+
+### New
+- **Wireless Android Auto.** If Android Auto never tries to join the car, RePair now shows how to turn on wireless Android Auto.
+
+### Fixed
+- Other small fixes.
+
 ## 1.0.86 (2026-12-24)
 
 ### Fixed
