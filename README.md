@@ -121,10 +121,10 @@ This isn't a guarantee, and other phones may work too. If RePair works on yours,
 - Your car paired with your phone over Bluetooth.
 - **Wireless Android Auto** turned on in Android Auto itself. Do this once before your first run:
   1. Open Android Auto's settings and tap **Version** 10 times.
-  2. Tap **OK**.
+  2. If it asks, tap **OK**.
   3. In **⋮ > Developer settings**, make sure **Wireless Android Auto** is on.
 
-  If it's off, Android Auto never tries to join the car's Wi-Fi, and RePair shows these steps.
+  If it's off, Android Auto never tries to join the car's Wi-Fi. If Android Auto doesn't start, RePair may show these steps.
 
 ## Getting started 🚀
 

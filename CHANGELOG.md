@@ -1,5 +1,12 @@
 # What's new in RePair
 
+## 1.0.88 (2027-01-01)
+
+### Fixed
+- If Android Auto doesn't start, RePair may ask you to check that wireless Android Auto is on, and says what to do if it already is.
+- If "Reconnect Vexer automatically" is on, Vexer now also comes back after a USB cable, even when you had just switched to it from Shizuku or Off.
+- Other small fixes.
+
 ## 1.0.87 (2026-12-31)
 
 ### New
