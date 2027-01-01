@@ -1,5 +1,14 @@
 # What's new in RePair
 
+## 1.0.90 (2027-01-01)
+
+### New
+- Future updates take fewer taps.
+
+### Fixed
+- RePair tells you faster why Vexer isn't connected, and what to do.
+- Other small fixes.
+
 ## 1.0.89 (2027-01-01)
 
 ### Fixed
