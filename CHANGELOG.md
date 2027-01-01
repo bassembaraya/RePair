@@ -1,5 +1,12 @@
 # What's new in RePair
 
+## 1.0.89 (2027-01-01)
+
+### Fixed
+- Vexer now reconnects soon after you turn Samsung's Auto Blocker off.
+- Fixed some text in the log.
+- Small code cleanup.
+
 ## 1.0.88 (2027-01-01)
 
 ### Fixed
